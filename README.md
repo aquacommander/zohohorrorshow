@@ -12,4 +12,4 @@ Work in progress:
 - Consistently wrap inconsistent fields (no numeric strings!)
 - Make sure everything that might be nil is wrapped in an Option (This isn't documented so will probably be a matter of experimentation)
 - Better documentation
-- Deduplicate with macros where possible
+
